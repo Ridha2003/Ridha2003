@@ -24,7 +24,7 @@ ahmedridha.melayah@medtech.tn
 | [**PalmGuard**](https://github.com/Ridha2003/palmguard) · IEEE TSYP 14 | Acoustic node that detects red palm weevil larvae inside palm trunks and alerts over LoRa. Analog front end, ESP32-S3 firmware, int8 edge AI, Pico receiver, PC dashboard | ESP32-S3, ESP-IDF, KiCad, TFLite Micro, Python |
 | [**RobotDog**](https://github.com/Ridha2003/Robotic-Dog) · with [Ahmed Hammouda](https://github.com/Ahmed-Hammoda) | 12-servo quadruped on Raspberry Pi 5 + STM32 with PS4 control, IMU, LiDAR and camera; ROS 2 stack and an Electron dashboard over BLE/WebSocket; two custom PCBs | ROS 2, STM32, Electron.js, PyBullet |
 | [**Husky mobile manipulator**](https://github.com/Ridha2003/husky-mobile-manipulator) · Enova Robotics internship | Autonomous fetch-and-place with a Husky + UR arm: UR3 → UR5 migration (9 defects diagnosed across physics, planning and orchestration), then behaviour-tree orchestration with Groot2 and an operator GUI | ROS, MoveIt, Gazebo, BT.CPP, Python, C++ |
-| **ChromaFormer** | Transformer encoder-decoder written from scratch for image colorization in CIE Lab (5.2 M params), plus a caption generator and a classifier (92 % val. acc.) | PyTorch |
+| [**ChromaFormer**](https://github.com/Ridha2003/chromaformer) | Transformer encoder-decoder written from scratch for image colorization in CIE Lab (5.2 M params), plus a caption generator and a classifier (92 % val. acc.) | PyTorch |
 | **Prosthetic hand** · MedTech research internship | EMG and flex-sensor driven hand with servo actuation, calibration and filtering | Arduino, signal processing |
 | **AeroData** | Drone telemetry over NRF24L01 with a live Python dashboard and custom PCB | Arduino, KiCad/Altium |
 
