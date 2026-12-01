@@ -25,7 +25,7 @@ ahmedridha.melayah@medtech.tn
 | [**RobotDog**](https://github.com/Ridha2003/Robotic-Dog) · with [Ahmed Hammouda](https://github.com/Ahmed-Hammoda) | 12-servo quadruped on Raspberry Pi 5 + STM32 with PS4 control, IMU, LiDAR and camera; ROS 2 stack and an Electron dashboard over BLE/WebSocket; two custom PCBs | ROS 2, STM32, Electron.js, PyBullet |
 | [**Husky mobile manipulator**](https://github.com/Ridha2003/husky-mobile-manipulator) · Enova Robotics internship | Autonomous fetch-and-place with a Husky + UR arm: UR3 → UR5 migration (9 defects diagnosed across physics, planning and orchestration), then behaviour-tree orchestration with Groot2 and an operator GUI | ROS, MoveIt, Gazebo, BT.CPP, Python, C++ |
 | [**ChromaFormer**](https://github.com/Ridha2003/chromaformer) | Transformer encoder-decoder written from scratch for image colorization in CIE Lab (5.2 M params), plus a caption generator and a classifier (92 % val. acc.) | PyTorch |
-| **Prosthetic hand** · MedTech research internship | EMG and flex-sensor driven hand with servo actuation, calibration and filtering | Arduino, signal processing |
+| [**Prosthetic hand**](https://github.com/Ridha2003/prosthetic-hand) · MedTech research internship | 3D-printed hand driven by forearm EMG: per-user calibration, hysteresis, servo tendons, fingertip force sensors and haptic feedback | Arduino, PCA9685, KiCad, signal processing |
 | **AeroData** | Drone telemetry over NRF24L01 with a live Python dashboard and custom PCB | Arduino, KiCad/Altium |
 
 ### Experience
